@@ -7,8 +7,14 @@ This is the place for _help_ and _documentation_ for **bmLaunch**.
 It offers quick access to your bookmarks. all bookmarks are collected at startup and displayed in groups.
 
 # Keyboard
-## Accesskeys in Firefox
-### Linux / Windows
+## Accesskeys
+### General Handling
+#### Linux / Windows
 ALT + SHIFT + Accesskey
-### Mac
+#### Mac
 CTRL + OPTION + Accesskey
+### Usage in this Add-on
+* C - open the Github-Code page
+* I - open the Github-Issues page
+* W - open the Github-Wiki page
+* S - sets focus to search field
