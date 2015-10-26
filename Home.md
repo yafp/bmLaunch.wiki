@@ -11,7 +11,8 @@ The UI (user-interface) comes with a search field - bookmarks matching the users
 
 # Keyboard
 ## Classic shortcuts
-* ESC - Jumps focus to search or resets the content of search
+> ESC 
+Jumps focus to search or resets the content of search
 
 Normal shortcuts are realized via shortcut.js.
 
@@ -25,7 +26,7 @@ Normal shortcuts are realized via shortcut.js.
 > ALT + SHIFT + Accesskey
 
 #### Mac
-CTRL + OPTION + Accesskey
+> CTRL + OPTION + Accesskey
 
 ### Usage in this Add-on
 * C - open the Github-Code page
