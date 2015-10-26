@@ -11,14 +11,16 @@ The UI (user-interface) comes with a search field - bookmarks matching the users
 
 # Keyboard
 ## Classic shortcuts
+* ESC - Jumps focus to search or resets the content of search
+
 Normal shortcuts are realized via shortcut.js.
+
 
 ## Accesskeys
 
 ### General Handling
-* ESC - Jumps focus to search or resets the content of search
 
-#### Linux / Windows
+#### Linux & Windows
 
 > ALT + SHIFT + Accesskey
 
