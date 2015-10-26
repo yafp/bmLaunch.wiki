@@ -1,23 +1,21 @@
-
-# Keyboard
-## Classic shortcuts
+# Classic shortcuts
 * ESC - Jumps focus to search or resets the content of search
 
 Normal shortcuts are realized via shortcut.js.
 
 
-## Accesskeys
+# Accesskeys
 
-### General Handling
+## General Handling
 
-#### Linux & Windows
+### Linux & Windows
 
 > ALT + SHIFT + Accesskey
 
-#### Mac
+### Mac
 > CTRL + OPTION + Accesskey
 
-### Usage in this Add-on
+## Usage in this Add-on
 * C - open the Github-Code page
 * I - open the Github-Issues page
 * W - open the Github-Wiki page
